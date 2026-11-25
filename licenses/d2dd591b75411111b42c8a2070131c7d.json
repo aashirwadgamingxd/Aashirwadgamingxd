@@ -1,0 +1,22 @@
+{
+  "alg": "ed25519",
+  "envelope": {
+    "data": {
+      "status": "active",
+      "license_key": "HVM-LBO6-9S6U-5E4F-2026",
+      "machine_id": null,
+      "owner": "Aashirwad GOUR",
+      "email": "admin",
+      "usage_type": "single",
+      "max_activations": 99,
+      "expires_at": "2147-11-25",
+      "expires_ts": 5614012799,
+      "issued_at": "2026-11-25",
+      "notes": "",
+      "ts": 1795622716,
+      "message": "License is active"
+    },
+    "ts": 1795622716
+  },
+  "signature": "PEaDzxi6Ssj9ShF8Gn19/Zshn9Jc7RsT/p6sxm/jnKlIzEBfPDu2QEcvKsC1Ze1Ijj58YHGw3gzeDZzfd6qECA=="
+}
