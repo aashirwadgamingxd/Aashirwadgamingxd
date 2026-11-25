@@ -1,0 +1,22 @@
+{
+  "alg": "ed25519",
+  "envelope": {
+    "data": {
+      "status": "active",
+      "license_key": "HVM-N9UT-4RW3-2MS0-2026",
+      "machine_id": null,
+      "owner": "Aashirwa",
+      "email": "hdmdb",
+      "usage_type": "single",
+      "max_activations": 99,
+      "expires_at": "2027-11-25",
+      "expires_ts": 1827187199,
+      "issued_at": "2026-11-25",
+      "notes": "",
+      "ts": 1795624030,
+      "message": "License is active"
+    },
+    "ts": 1795624030
+  },
+  "signature": "+BjUti7Qyh1sHb/cgSyjl0deV+vz17Si+vuGKlZehBJDUWA+YIah1XKQoFaBMVQuOUpgEUO8aMXY1/WBKxLaCQ=="
+}
