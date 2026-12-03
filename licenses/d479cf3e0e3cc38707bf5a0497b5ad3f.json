@@ -1,0 +1,22 @@
+{
+  "alg": "ed25519",
+  "envelope": {
+    "data": {
+      "status": "active",
+      "license_key": "HVM-O24F-6AN2-OT7Q-2026",
+      "machine_id": null,
+      "owner": "Luice",
+      "email": "luice@gmail.com",
+      "usage_type": "single",
+      "max_activations": 9,
+      "expires_at": "2027-12-03",
+      "expires_ts": 1827878399,
+      "issued_at": "2026-12-03",
+      "notes": "",
+      "ts": 1796262571,
+      "message": "License is active"
+    },
+    "ts": 1796262571
+  },
+  "signature": "mpWzNuWXE/5c/L8Xl/C++kOiYW5xbqItJzSSfyOe1YTavhV93YFccezuRdV76wnzAc1S9alr+ITpg9tLgQAQAg=="
+}
